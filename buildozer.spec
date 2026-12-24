@@ -1,11 +1,11 @@
 [app]
-title = Abeko Shop
-package.name = abekoshop
+title = Abeko Correct Scores
+package.name = abekoscores
 package.domain = org.abeko
 source.dir = .
 source.include_exts = py
 version = 0.1
-requirements = python3,kivy
+requirements = python3,kivy,openssl
 orientation = portrait
 fullscreen = 0
 [buildozer]
